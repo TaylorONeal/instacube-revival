@@ -1,4 +1,4 @@
-# The feed server
+# The feed server for your Instacube / Hashtag Cube
 
 The cube downloads everything from one folder on a static web host. There's no backend, database or
 login: a build renders JPEGs and a `manifest.json` into `public/<CUBE_TOKEN>/`, and the host serves it.

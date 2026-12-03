@@ -1,4 +1,4 @@
-# Troubleshooting
+# Troubleshooting the Instacube / Hashtag Cube
 
 Every problem below happened to us at least once. Logs first:
 

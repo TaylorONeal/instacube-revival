@@ -1,4 +1,4 @@
-# Themes
+# Themes for the Instacube / Hashtag Cube
 
 A theme is a folder: `feed/themes/<id>/theme.json` plus an `art/` folder. Two examples ship with the repo:
 

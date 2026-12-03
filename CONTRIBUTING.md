@@ -1,4 +1,4 @@
-# Contributing
+# Contributing to Instacube / Hashtag Cube Revival
 
 Pull requests welcome, especially:
 

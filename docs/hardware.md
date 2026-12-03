@@ -1,4 +1,4 @@
-# Hardware
+# Hardware (Instacube / Hashtag Cube)
 
 Measured on a real unit (board marking T-736) by reading its kernel, `script.bin`, input devices and
 partitions over adb. Other production runs may differ; if yours does, please open a PR.

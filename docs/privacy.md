@@ -1,4 +1,4 @@
-# Privacy
+# Privacy (Instacube / Hashtag Cube Revival)
 
 ## Keeping your own setup private
 

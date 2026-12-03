@@ -1,4 +1,4 @@
-# Option B: boot mainline Linux from a microSD card
+# Option B: boot mainline Linux from a microSD card (Instacube / Hashtag Cube)
 
 > [!NOTE]
 > **We didn't build this.** It's written from the hardware facts we measured ([hardware.md](hardware.md)),

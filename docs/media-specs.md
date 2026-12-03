@@ -1,4 +1,4 @@
-# Media specs
+# Media specs for the Instacube / Hashtag Cube
 
 What the cube (A13, Android 4.0.4 userland, the reference player) can actually play, and how to encode it.
 

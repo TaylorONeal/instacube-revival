@@ -1,4 +1,4 @@
-# Option A: the native player on the internal chip
+# Option A: the native player on the internal chip (Instacube / Hashtag Cube)
 
 This is the route we took. No case opening, about an evening of work, and every change is reversible.
 

@@ -1,4 +1,4 @@
-# Getting in
+# Getting in to an Instacube / Hashtag Cube
 
 ## 1. Plug in and look for adb
 

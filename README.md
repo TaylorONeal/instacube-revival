@@ -1,6 +1,6 @@
-# Instacube Revival
+# Instacube / Hashtag Cube (#Cube) Revival
 
-**Bring a dead Instacube (later sold as Hashtag Cube) back to life as a photo frame, dashboard and tiny music box that you control, with no Instagram and no cloud service you don't own.**
+**Bring a dead Instacube, also sold as Hashtag Cube or #Cube, back to life as a photo frame, dashboard and tiny music box that you control, with no Instagram and no cloud service you don't own.**
 
 <p align="center">
   <img src="docs/img/preview-sheet.jpg" alt="Example slides rendered by this repo: a countdown card, a weather card, a quote card and sample photos" width="720">
@@ -11,7 +11,7 @@
 > **This project has nothing to do with Instagram and does not connect to Instagram in any way.**
 > It doesn't log in, scrape, use the Instagram API, or show Instagram content. Instagram's name appears here
 > only because that is what this hardware was originally built for and sold as. This project is not affiliated
-> with or endorsed by Instagram, Meta, or the original makers of the Instacube.
+> with or endorsed by Instagram, Meta, or the original makers of the Instacube / Hashtag Cube.
 >
 > The point is the opposite of social media: take a well-made device that would otherwise end up as e-waste,
 > and make it what it was always meant to be, a little square window in your home that shows the pictures
@@ -22,7 +22,7 @@
 ## Contents
 
 - [Why this exists](#why-this-exists)
-- [A short history of the Instacube](#a-short-history-of-the-instacube)
+- [A short history of the Instacube / Hashtag Cube](#a-short-history-of-the-instacube--hashtag-cube)
 - [What you get](#what-you-get)
 - [How it works](#how-it-works)
 - [Two ways to revive a cube](#two-ways-to-revive-a-cube)
@@ -51,7 +51,11 @@ else's servers. This repo is that software, plus everything we learned getting t
 - **Make it delightful again.** Crossfading photos, cards with today's date and weather, a countdown to
   whatever you're looking forward to, soft music with quiet hours, and buttons that do what you'd expect.
 
-## A short history of the Instacube
+## A short history of the Instacube / Hashtag Cube
+
+> **One device, three names.** It launched as the **Instacube**, and in November 2014 it was renamed
+> **Hashtag Cube**, also written **#Cube**. Same hardware. If you have either one, this repo is for you.
+> Below, "the cube" means either.
 
 | When | What happened |
 |---|---|
@@ -106,7 +110,7 @@ The cube is deliberately dumb. It downloads one `manifest.json`, fetches any fil
 and plays them offline. All text, fonts and layout are baked into JPEGs on a real computer, so the
 device needs no browser, no fonts and no modern TLS stack beyond the CA bundle compiled into the player.
 
-## Two ways to revive a cube
+## Two ways to revive an Instacube / Hashtag Cube
 
 | | **Option A: native player on the internal chip** (what we did) | **Option B: boot Linux from a microSD card** (documented, not done by us) |
 |---|---|---|

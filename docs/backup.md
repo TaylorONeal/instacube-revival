@@ -1,4 +1,4 @@
-# Back up the cube first
+# Back up the cube first (Instacube / Hashtag Cube)
 
 There is **no firmware download for this device anywhere**. If your cube still has its original software,
 a backup is the only copy of it that will ever exist. Make one before changing anything, even if you're

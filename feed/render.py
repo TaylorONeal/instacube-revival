@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Instacube feed renderer.
+"""Instacube / Hashtag Cube (#Cube) feed renderer.
 
 Builds every slide for one theme as 800x600 baseline JPEGs plus manifest.json.
 Art is made once (AI or hand). Text that changes (dates, countdown, weather)
