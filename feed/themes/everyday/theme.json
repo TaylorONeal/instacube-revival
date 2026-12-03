@@ -1,0 +1,52 @@
+{
+  "id": "everyday",
+  "title": "Everyday",
+  "title_card": {"line1": "Hello", "line2": "GOOD TO SEE YOU"},
+  "footer": null,
+  "slide_seconds": 20,
+  "canvas": [800, 600],
+  "safe_square": [100, 0, 700, 600],
+  "palette": {
+    "parchment": "#F4EFE6", "ink": "#24262B", "pine": "#2F5D50", "cranberry": "#B2543E",
+    "gold": "#A88B4A", "teal": "#3C6E8F", "snow": "#FFFFFF"
+  },
+  "fonts": {
+    "display": "fonts/PlayfairDisplaySC-Bold.ttf",
+    "body": "fonts/IMFeENrm28P.ttf",
+    "italic": "fonts/IMFeENit28P.ttf",
+    "caps": "fonts/IMFeENsc28P.ttf",
+    "script": "fonts/PinyonScript-Regular.ttf"
+  },
+  "weather": {
+    "art": "art/weather.jpg",
+    "title": "Today's Weather",
+    "units": "C",
+    "cities": [
+      {"name": "Tokyo", "lat": 35.6762, "lon": 139.6503},
+      {"name": "London", "lat": 51.5072, "lon": -0.1276},
+      {"name": "Reykjavík", "lat": 64.1466, "lon": -21.9426},
+      {"name": "Sydney", "lat": -33.8688, "lon": 151.2093},
+      {"name": "New York", "lat": 40.7128, "lon": -74.0060},
+      {"name": "Cape Town", "lat": -33.9249, "lon": 18.4241}
+    ]
+  },
+  "static_cards": [
+    {"id": "title", "art": "art/title.jpg",
+     "text": {"value": "Hello", "font": "script", "size": 96, "box": [150, 240, 650, 360], "color": "#FFFFFF"}}
+  ],
+  "lyric_cards": [
+    {"id": "quote-thoreau", "art": "art/quote.jpg", "song": "Henry David Thoreau, Walden", "year": "1854",
+     "lines": ["I went to the woods because", "I wished to live deliberately."]},
+    {"id": "quote-emerson", "art": "art/quote.jpg", "song": "Ralph Waldo Emerson", "year": "1841",
+     "lines": ["Adopt the pace of nature:", "her secret is patience."]}
+  ],
+  "photos": {
+    "categories": ["Landscapes", "Abstract", "Night"],
+    "pattern": ["Landscapes", "Abstract", "Night"]
+  },
+  "rotation": {
+    "open_with": "title",
+    "insert_every": 5,
+    "special_order": ["weather", "lyric"]
+  }
+}

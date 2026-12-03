@@ -1,0 +1,31 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  player:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: player } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.22" }
+      - run: make test build
+  feed:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: feed } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "Pillow>=10,<13"
+      - run: |
+          for t in themes/*/; do
+            python render.py --theme "$t" --photos samples/photos --out "/tmp/out/$(basename $t)" --weather-json samples/sample-weather.json
+          done
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

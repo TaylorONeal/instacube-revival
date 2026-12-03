@@ -1,0 +1,9 @@
+# /cache/cube/wpa.conf  - pushed by scripts/install-player.sh with mode 600.
+# The cube's Realtek RTL8188EUS radio is 2.4 GHz only. Use a 2.4 GHz SSID (or a 2.4 GHz-only guest network).
+ctrl_interface=/dev/cubew
+update_config=0
+network={
+    ssid="YOUR_2G_NETWORK_NAME"
+    psk="YOUR_WIFI_PASSWORD"
+    key_mgmt=WPA-PSK
+}

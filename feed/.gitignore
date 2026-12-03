@@ -1,0 +1,9 @@
+public/
+out/
+.venv/
+__pycache__/
+.vercel/
+.published.json
+node_modules/
+audio/tracks/
+photos/

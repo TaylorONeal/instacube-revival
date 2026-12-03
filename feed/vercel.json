@@ -1,0 +1,16 @@
+{
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "bash build.sh",
+  "outputDirectory": "public",
+  "cleanUrls": false,
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
+    { "source": "/status.json", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
+    { "source": "/(.*)/manifest.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=60" }] },
+    { "source": "/(.*)/card-(.*).jpg", "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }] },
+    { "source": "/(.*)/p-(.*).jpg", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }] },
+    { "source": "/(.*)/audio/(.*).ogg", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }] },
+    { "source": "/(.*)/moments/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }] }
+  ]
+}

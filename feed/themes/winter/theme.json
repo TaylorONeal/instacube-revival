@@ -1,0 +1,59 @@
+{
+  "id": "winter",
+  "title": "Winter",
+  "title_card": {"line1": "Winter", "line2": "SEASON'S GREETINGS"},
+  "footer": "Season's Greetings",
+  "printed_footers": [],
+  "active": {"from": "11-20", "to": "01-06"},
+  "canvas": [800, 600],
+  "safe_square": [100, 0, 700, 600],
+  "slide_seconds": 20,
+  "palette": {
+    "parchment": "#F3E9D2", "ink": "#2B2A26", "pine": "#1F4D3A", "cranberry": "#9E2A2B",
+    "gold": "#B08D3C", "teal": "#3E7C7B", "snow": "#FFFFFF"
+  },
+  "fonts": {
+    "display": "fonts/PlayfairDisplaySC-Bold.ttf",
+    "body": "fonts/IMFeENrm28P.ttf",
+    "italic": "fonts/IMFeENit28P.ttf",
+    "caps": "fonts/IMFeENsc28P.ttf",
+    "script": "fonts/PinyonScript-Regular.ttf"
+  },
+  "countdown": {"month": 1, "day": 1, "event": "the New Year", "unit_one": "day", "unit_many": "days",
+                "today_text": "Happy New Year!", "art": "art/countdown.jpg"},
+  "weather": {
+    "art": "art/weather.jpg",
+    "snow_art": "art/snow.jpg",
+    "title": "Weather Around the World",
+    "snow_title": "Will It Snow?",
+    "units": "C",
+    "cities": [
+      {"name": "Tokyo", "lat": 35.6762, "lon": 139.6503},
+      {"name": "London", "lat": 51.5072, "lon": -0.1276},
+      {"name": "Reykjavík", "lat": 64.1466, "lon": -21.9426},
+      {"name": "Sydney", "lat": -33.8688, "lon": 151.2093},
+      {"name": "New York", "lat": 40.7128, "lon": -74.0060},
+      {"name": "Cape Town", "lat": -33.9249, "lon": 18.4241}
+    ]
+  },
+  "static_cards": [
+    {"id": "title", "art": "art/title.jpg",
+     "text": {"value": "Season's Greetings", "font": "script", "size": 64, "box": [150, 250, 650, 350], "color": "#FFFFFF"}}
+  ],
+  "lyric_cards": [
+    {"id": "lyric-jingle", "song": "Jingle Bells", "year": "1857",
+     "lines": ["Dashing through the snow", "in a one-horse open sleigh,", "o'er the fields we go,", "laughing all the way."]},
+    {"id": "lyric-overriver", "song": "Over the River and Through the Wood", "year": "1844",
+     "lines": ["Over the river and through the wood,", "the horse knows the way", "to carry the sleigh", "through the white and drifted snow."]}
+  ],
+  "photos": {
+    "categories": ["Landscapes", "Abstract", "Night"],
+    "pattern": ["Landscapes", "Abstract", "Landscapes", "Night"]
+  },
+  "rotation": {
+    "open_with": "title",
+    "insert_every": 4,
+    "special_order": ["countdown", "lyric", "weather", "snow", "title"]
+  },
+  "moments": []
+}

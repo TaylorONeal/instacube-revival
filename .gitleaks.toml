@@ -1,0 +1,6 @@
+title = "instacube-revival"
+[extend]
+useDefault = true
+[allowlist]
+description = "public font license notices and generated sample data"
+paths = ['''feed/fonts/OFL\.txt''', '''feed/samples/sample-weather\.json''']

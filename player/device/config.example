@@ -1,0 +1,33 @@
+# /cache/cube/config  (key=value, one per line, # starts a comment)
+# Copy this file, edit it, and push it with: adb push config /cache/cube/config
+
+# Where the player downloads manifest.json. Keep the real URL out of git:
+# the secret path segment is the only thing protecting your photos.
+feed_url=https://your-feed.example.com/REPLACE_WITH_RANDOM_TOKEN/manifest.json
+
+# Plain http is refused unless you turn this on (only for a feed on your own LAN).
+allow_http=0
+
+# Start the music automatically when outside quiet hours.
+autoplay=1
+
+# Local time. Offset from UTC in minutes for standard time, plus a DST rule (us | eu | none).
+# Examples: UTC-5 with US DST -> -300/us ; UTC+1 with EU DST -> 60/eu ; UTC+9 -> 540/none
+tz_offset_minutes=0
+dst=none
+
+# Quiet hours in local time: music auto-mutes from quiet_start until quiet_end.
+# Set both to the same number to disable.
+quiet_start=22
+quiet_end=8
+
+# Touch calibration. The stock FT5x06 reports both axes inverted on the units we have seen;
+# the player reads the axis ranges itself, so start with these off and flip if swipes go backwards.
+invert_x=0
+invert_y=0
+swap_xy=0
+
+# Linux key codes of the three top buttons (find yours with: adb shell getevent -l)
+key_heart=115
+key_middle=114
+key_power=116
